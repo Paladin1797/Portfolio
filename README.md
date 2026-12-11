@@ -3,7 +3,7 @@
   <h1>👋 Hello, I'm Ram</h1>
   <p><b>Network Engineer | SD-WAN · Network Security · Automation · Cloud Networking</b></p>
 <p>I design, build and automate enterprise networks: campus and SD-WAN, network access
-control, firewalls, wireless and AWS cloud networking. 🌐 Interested in low-latency networking, edge compute and wireless for real-time applicationsMy focus is secure, resilient
+control, firewalls, wireless and AWS cloud networking. Interested in low-latency networking, edge compute and wireless for real-time applications. My focus is secure, resilient
 infrastructure that's automated wherever possible with Python, Ansible and Terraform.</p>
 <p>Outside work, I run a self-built Proxmox lab (dual Xeon, 256 GB RAM) for multi-vendor
 testing, and I publish research on hybrid-cloud SD-WAN routing and security
