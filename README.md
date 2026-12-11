@@ -13,7 +13,7 @@
   <h2>📜 Certifications</h2>
   <ul>
     <li>✅ CCNP Certified</li>
-    <li>✅ AWS Networking Speciality Certified</li>
+    <li>✅ AWS Networking Specialty Certified</li>
     <li>✅ Cisco Meraki Certified</li>
     <li>✅ CCNP Encor Certified</li>
     <li>✅ CCNP Wirless Implementation Certified</li>
