@@ -19,11 +19,11 @@
     <li>✅ CCNP Wirless Implementation Certified</li>
   </ul>
 
-  <h2>📬 Contact</h2>
-  <ul>
-    <li>Email: ricky.sriram@gmail.com</li>
-    <li>LinkedIn: <a href="https://linkedin.com/in/yourname">https://www.linkedin.com/in/sriramadityan17/</a></li>
-    <li>GitHub: <a href="https://github.com/yourusername">https://github.com/Paladin1797</a></li>
-  </ul>
+<h2>📬 Contact</h2>
+<ul>
+  <li>Email: <a href="mailto:ricky.sriram@gmail.com">ricky.sriram@gmail.com</a></li>
+  <li>LinkedIn: <a href="https://www.linkedin.com/in/sriramadityan17/">linkedin.com/in/sriramadityan17</a></li>
+  <li>GitHub: <a href="https://github.com/Paladin1797">github.com/Paladin1797</a></li>
+</ul>
 </body>
 </html>
