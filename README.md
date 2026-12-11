@@ -23,11 +23,6 @@
   <li><b>Key decisions:</b> Sizing CPU and RAM for each virtual appliance, separating management
       and data networks across the NIC ports, and choosing the platform under licensing limits</li>
 </ul>
-<p>
-  <!-- Add once ready -->
-  <a href="[link-to-diagram.png]">Architecture diagram</a> ·
-  <a href="[link-to-screenshots-folder]">Screenshots</a>
-</p>
 
 <h3>2. AWS Cloud Network Infrastructure via CI/CD</h3>
 <p>
@@ -44,16 +39,16 @@
 
 <h3>3. Cisco Meraki Device Onboarding</h3>
 <ul>
-  <li>Claimed and onboarded Meraki devices through the Meraki Dashboard</li>
-  <li>[Onboarded MX64,MX67,MX85 and MX95, for low cost economy Guest Wifi and Dedicated Guest Wifi]</li>
+  <li>Claimed - Onboarded Cisco Meraki MX64, MX67, MX85 and MX95 security appliances through the Meraki Dashboard
+- Configured guest network access: a shared low-cost guest Wi-Fi option and a dedicated guest Wi-Fi option</li>
 </ul>
 
 <h2>📄 Research & Publications</h2>
 <ul>
-  <li>[Paper title], <i>IEEE [Conference]</i>, 2026. <a href="https://ieeexplore.ieee.org/abstract/document/11644157">IEEE Xplore</a></li>
-  <li>[Paper title], <i>IEEE [Conference]</i>, 2026. <a href="https://ieeexplore.ieee.org/abstract/document/11644178">IEEE Xplore</a></li>
+  <li>End-to-End Visibility in Hybrid Networks: Correlating VPC Flow Logs and Thousand Eyes Telemetry for Latency Root Cause Analysis, <i>IEEE ICCMSO2026</i>, 2026. <a href="https://ieeexplore.ieee.org/abstract/document/11644157">IEEE Xplore</a></li>
+  <li>Control Plane Convergence in Hybrid Networks with Evaluating Policy Propagation across On-Prem SD-WAN and Cloud Transit Gateways, <i>IEEE ICCMSO2026</i>, 2026. <a href="https://ieeexplore.ieee.org/abstract/document/11644178">IEEE Xplore</a></li>
   <li>Best Paper Award, IC3T 2026 (Springer)</li>
-  <li><a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qokKQxIAAAAJ&citation_for_view=qokKQxIAAAAJ:u-x6o8ySG0sC">Google Scholar profile</a></li>
+  <li><a href=https://scholar.google.com/citations?user=qokKQxIAAAAJ&hl=en>Google Scholar profile</a></li>
 </ul>
 
 <h3>🔄 Lab Rebuild (in progress)</h3>
