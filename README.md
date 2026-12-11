@@ -1,7 +1,15 @@
 
 <body>
   <h1>👋 Hello, I'm Sriram</h1>
-  <p>I'm a network engineer with experience in designing and troubleshooting secure, scalable networks.</p>
+  <p>**Network Engineer | SD-WAN · Network Security · Automation · Cloud Networking**
+
+I design, build and automate enterprise networks: campus and SD-WAN, network access
+control, firewalls, wireless and AWS cloud networking. My focus is secure, resilient
+infrastructure that's automated wherever possible with Python, Ansible and Terraform.
+
+Outside work, I run a self-built Proxmox lab (dual Xeon, 256 GB RAM) for multi-vendor
+testing, and I publish research on hybrid-cloud SD-WAN routing and security
+(IEEE, Springer).</p>
 
   <h2>🛠️ Projects</h2>
 
