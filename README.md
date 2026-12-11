@@ -35,7 +35,6 @@
       <b>GitHub Actions</b></li>
   <li>Credentials kept in GitHub Actions secrets, never in the repo</li>
 </ul>
-<p><a href="[link-to-terraform-repo]">View code</a></p>
 
 <h3>3. Cisco Meraki Device Onboarding</h3>
 <ul>
