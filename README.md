@@ -45,7 +45,7 @@
 <h3>3. Cisco Meraki Device Onboarding</h3>
 <ul>
   <li>Claimed and onboarded Meraki devices through the Meraki Dashboard</li>
-  <li>[Add specifics: which devices (MX, MS, MR), network setup, templates or VLANs you configured]</li>
+  <li>[Onboarded MX64,MX67,MX85 and MX95, for low cost economy Guest Wifi and Dedicated Guest Wifi]</li>
 </ul>
 
 <h2>📄 Research & Publications</h2>
