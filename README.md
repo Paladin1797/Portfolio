@@ -50,10 +50,10 @@
 
 <h2>📄 Research & Publications</h2>
 <ul>
-  <li>[Paper title], <i>IEEE [Conference]</i>, 2026. <a href="[IEEE Xplore link]">IEEE Xplore</a></li>
-  <li>[Paper title], <i>IEEE [Conference]</i>, 2026. <a href="[IEEE Xplore link]">IEEE Xplore</a></li>
+  <li>[Paper title], <i>IEEE [Conference]</i>, 2026. <a href="https://ieeexplore.ieee.org/abstract/document/11644157">IEEE Xplore</a></li>
+  <li>[Paper title], <i>IEEE [Conference]</i>, 2026. <a href="https://ieeexplore.ieee.org/abstract/document/11644178">IEEE Xplore</a></li>
   <li>Best Paper Award, IC3T 2026 (Springer)</li>
-  <li><a href="[Google Scholar profile link]">Google Scholar profile</a></li>
+  <li><a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qokKQxIAAAAJ&citation_for_view=qokKQxIAAAAJ:u-x6o8ySG0sC">Google Scholar profile</a></li>
 </ul>
 
 <h3>🔄 Lab Rebuild (in progress)</h3>
