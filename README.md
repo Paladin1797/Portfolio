@@ -6,7 +6,7 @@
 control, firewalls, wireless and AWS cloud networking. My focus is secure, resilient
 infrastructure that's automated wherever possible with Python, Ansible and Terraform.</p>
 <p>Outside work, I run a self-built Proxmox lab (dual Xeon, 256 GB RAM) for multi-vendor
-testing, and I publish research on hybrid-cloud SD-WAN routing and security.Interested in low-latency networking, edge compute and wireless for real-time applications
+testing, and I publish research on hybrid-cloud SD-WAN routing and security. Interested in low-latency networking, edge compute and wireless for real-time applications
 (IEEE, Springer).</p>
 
   <h2>🛠️ Projects</h2>
