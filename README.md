@@ -69,7 +69,7 @@ testing, and I publish research on hybrid-cloud SD-WAN routing and security
 <ul>
   <li>End-to-End Visibility in Hybrid Networks: Correlating VPC Flow Logs and Thousand Eyes Telemetry for Latency Root Cause Analysis, <i>IEEE ICCMSO2026</i>, 2026. <a href="https://ieeexplore.ieee.org/abstract/document/11644157">IEEE Xplore</a></li>
   <li>Control Plane Convergence in Hybrid Networks with Evaluating Policy Propagation across On-Prem SD-WAN and Cloud Transit Gateways, <i>IEEE ICCMSO2026</i>, 2026. <a href="https://ieeexplore.ieee.org/abstract/document/11644178">IEEE Xplore</a></li>
-  <li>Best Paper Award, IC3T 2026 (Springer)</li>
+  <li>From Configuration to Code: A Taxonomy and Migration Framework for Translating Cisco CLI Constructs into Terraform HCL Modules, Best Paper Award, IC3T 2026 (Springer)</li>
   <li><a href="https://scholar.google.com/citations?user=qokKQxIAAAAJ&hl=en">Google Scholar profile</a></li>
 </ul>
 
