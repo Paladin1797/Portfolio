@@ -1,13 +1,11 @@
 
 <body>
   <h1>👋 Hello, I'm Ram</h1>
-  <p>**Network Engineer | SD-WAN · Network Security · Automation · Cloud Networking**
-
-I design, build and automate enterprise networks: campus and SD-WAN, network access
+  <p><b>Network Engineer | SD-WAN · Network Security · Automation · Cloud Networking</b></p>
+<p>I design, build and automate enterprise networks: campus and SD-WAN, network access
 control, firewalls, wireless and AWS cloud networking. My focus is secure, resilient
-infrastructure that's automated wherever possible with Python, Ansible and Terraform.
-
-Outside work, I run a self-built Proxmox lab (dual Xeon, 256 GB RAM) for multi-vendor
+infrastructure that's automated wherever possible with Python, Ansible and Terraform.</p>
+<p>Outside work, I run a self-built Proxmox lab (dual Xeon, 256 GB RAM) for multi-vendor
 testing, and I publish research on hybrid-cloud SD-WAN routing and security
 (IEEE, Springer).</p>
 
@@ -31,8 +29,25 @@ testing, and I publish research on hybrid-cloud SD-WAN routing and security
   <li><b>Key decisions:</b> Sizing CPU and RAM for each virtual appliance, separating management
       and data networks across the NIC ports, and choosing the platform under licensing limits</li>
 </ul>
+<h3>2. Collapsed-Core Campus Network with Internet Access & Automation (EVE-NG)</h3>
+<p>
+  End-to-end campus network built in EVE-NG, routed out to the real internet and managed
+  with Python and Ansible.
+</p>
+<ul>
+  <li><b>Topology:</b> End hosts (VPCS) → Cisco IOS L2 access switches → Cisco IOS L3 core
+      switch (collapsed core/distribution) → Cisco IOS edge router → EVE-NG cloud bridge
+      (Network 0) → home router → ISP</li>
+  <li><b>End-to-end reachability:</b> Hosts resolve and reach <code>google.com</code> using
+      public DNS, verifying routing, the default route and NAT along the path</li>
+  <li><b>Python automation:</b> Script that SSHes from my local machine directly into the
+      lab devices for configuration and verification</li>
+  <li><b>Ansible:</b> Playbook that pushes syslog server configuration to all access switches</li>
+  <li><b>Key takeaways:</b> Bridging an emulated lab to the physical network, building the
+      management path for automation, and making the same change consistently across many switches</li>
+</ul>
 
-<h3>2. AWS Cloud Network Infrastructure via CI/CD</h3>
+<h3>3. AWS Cloud Network Infrastructure via CI/CD</h3>
 <p>
   Infrastructure-as-code deployment of a production-style AWS network, automated through a
   GitHub Actions pipeline.
@@ -44,10 +59,10 @@ testing, and I publish research on hybrid-cloud SD-WAN routing and security
   <li>Credentials kept in GitHub Actions secrets, never in the repo</li>
 </ul>
 
-<h3>3. Cisco Meraki Device Onboarding</h3>
+<h3>4. Cisco Meraki Device Onboarding</h3>
 <ul>
-  <li>Claimed - Onboarded Cisco Meraki MX64, MX67, MX85 and MX95 security appliances through the Meraki Dashboard
-- Configured guest network access: a shared low-cost guest Wi-Fi option and a dedicated guest Wi-Fi option</li>
+<li>Claimed and onboarded Cisco Meraki MX64, MX67, MX85 and MX95 security appliances through the Meraki Dashboard</li>
+<li>Configured guest network access: a shared low-cost guest Wi-Fi option and a dedicated guest Wi-Fi option</li>
 </ul>
 
 <h2>📄 Research & Publications</h2>
@@ -55,7 +70,7 @@ testing, and I publish research on hybrid-cloud SD-WAN routing and security
   <li>End-to-End Visibility in Hybrid Networks: Correlating VPC Flow Logs and Thousand Eyes Telemetry for Latency Root Cause Analysis, <i>IEEE ICCMSO2026</i>, 2026. <a href="https://ieeexplore.ieee.org/abstract/document/11644157">IEEE Xplore</a></li>
   <li>Control Plane Convergence in Hybrid Networks with Evaluating Policy Propagation across On-Prem SD-WAN and Cloud Transit Gateways, <i>IEEE ICCMSO2026</i>, 2026. <a href="https://ieeexplore.ieee.org/abstract/document/11644178">IEEE Xplore</a></li>
   <li>Best Paper Award, IC3T 2026 (Springer)</li>
-  <li><a href=https://scholar.google.com/citations?user=qokKQxIAAAAJ&hl=en>Google Scholar profile</a></li>
+  <li><a href="https://scholar.google.com/citations?user=qokKQxIAAAAJ&hl=en">Google Scholar profile</a></li>
 </ul>
 
 <h3>🔄 Lab Rebuild (in progress)</h3>
@@ -67,12 +82,10 @@ testing, and I publish research on hybrid-cloud SD-WAN routing and security
 
   <h2>📜 Certifications</h2>
   <ul>
-    <li>✅ CCNP Enterprise</li>
-    <li>✅ AWS Networking Specialty</li>
-    <li>✅ Cisco Meraki Certified</li>
-    <li>✅ CCNP ENCOR Specialist</li>
-    <li>✅ CCNP Wirless Implementation Specializtion</li>
-    <li>✅ CCNA Automation</li>
+    <li>✅ CCNP Enterprise (Core ENCOR + Wireless Implementation ENWLSI)</li>
+    <li>✅ AWS Certified Advanced Networking – Specialty</li>
+    <li>✅ Engineering Cisco Meraki Solutions Specialist</li>
+    <li>✅ CCNA Automation (formerly DevNet Associate)</li>
   </ul>
 
 <h2>📬 Contact</h2>
@@ -82,4 +95,3 @@ testing, and I publish research on hybrid-cloud SD-WAN routing and security
   <li>GitHub: <a href="https://github.com/Paladin1797">github.com/Paladin1797</a></li>
 </ul>
 </body>
-</html>
