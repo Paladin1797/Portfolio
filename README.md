@@ -3,20 +3,74 @@
   <h1>👋 Hello, I'm Sriram</h1>
   <p>I'm a network engineer with experience in designing and troubleshooting secure, scalable networks.</p>
 
-  <h2>💼 Projects</h2>
-  <ul>
-    <li><strong>CI/CD AWS Cloud Network Infrastructure Implementation</strong> – Implemented a multi-subnet VPC with IGW and NAT Gateway along with RT using Github Action and Terraform. 
-    <li><strong>Cisco Meraki Dashboard device onboarding</strong> – Configured Meraki Devices using Meraki Dashboard.</li>
-    <li><strong>Cisco SD WAN</strong> – Setup a basic Cisco SD WAN infrastructure with vManage, vBond and vSmart to streamline on boarding of branch routers.</li>
-  </ul>
+  <h2>🛠️ Projects</h2>
+
+<h3>1. Enterprise Network & Security Home Lab (Proxmox)</h3>
+<p>
+  Self-built virtualization server hosting a multi-vendor enterprise lab for SD-WAN, network
+  access control, firewalling and wireless, used for hands-on testing and research.
+</p>
+<ul>
+  <li><b>Hardware (custom build):</b> Dual Intel Xeon (44 cores), 256 GB RAM, 4 TB SSD,
+      4-port 1 GbE NIC, Huananzhi dual-socket motherboard</li>
+  <li><b>Hypervisor:</b> Started on VMware ESXi; migrated to Proxmox VE because of licensing
+      limits on full vCPU allocation</li>
+  <li><b>Cisco Catalyst SD-WAN:</b> Full controller stack (vManage, vBond, vSmart) with
+      edge onboarding</li>
+  <li><b>Cisco ISE:</b> Single-node deployment for network access control</li>
+  <li><b>Fortinet FortiGate:</b> Virtual firewall in the traffic path (passthrough policy)</li>
+  <li><b>Cisco Catalyst 9800-CL WLC:</b> Wireless controller deployment and GUI-based configuration</li>
+  <li><b>Key decisions:</b> Sizing CPU and RAM for each virtual appliance, separating management
+      and data networks across the NIC ports, and choosing the platform under licensing limits</li>
+</ul>
+<p>
+  <!-- Add once ready -->
+  <a href="[link-to-diagram.png]">Architecture diagram</a> ·
+  <a href="[link-to-screenshots-folder]">Screenshots</a>
+</p>
+
+<h3>2. AWS Cloud Network Infrastructure via CI/CD</h3>
+<p>
+  Infrastructure-as-code deployment of a production-style AWS network, automated through a
+  GitHub Actions pipeline.
+</p>
+<ul>
+  <li>Multi-subnet VPC (public and private) with Internet Gateway, NAT Gateway and route tables</li>
+  <li>Provisioned with <b>Terraform</b>; plan and apply run automatically on push through
+      <b>GitHub Actions</b></li>
+  <li>Credentials kept in GitHub Actions secrets, never in the repo</li>
+</ul>
+<p><a href="[link-to-terraform-repo]">View code</a></p>
+
+<h3>3. Cisco Meraki Device Onboarding</h3>
+<ul>
+  <li>Claimed and onboarded Meraki devices through the Meraki Dashboard</li>
+  <li>[Add specifics: which devices (MX, MS, MR), network setup, templates or VLANs you configured]</li>
+</ul>
+
+<h2>📄 Research & Publications</h2>
+<ul>
+  <li>[Paper title], <i>IEEE [Conference]</i>, 2026. <a href="[IEEE Xplore link]">IEEE Xplore</a></li>
+  <li>[Paper title], <i>IEEE [Conference]</i>, 2026. <a href="[IEEE Xplore link]">IEEE Xplore</a></li>
+  <li>Best Paper Award, IC3T 2026 (Springer)</li>
+  <li><a href="[Google Scholar profile link]">Google Scholar profile</a></li>
+</ul>
+
+<h3>🔄 Lab Rebuild (in progress)</h3>
+<p>
+  Rebuilding the full lab from scratch on Proxmox with documented, repeatable steps
+  (infrastructure as code where possible). Progress log, diagrams and configs are added here
+  as each part comes up.
+</p>
 
   <h2>📜 Certifications</h2>
   <ul>
-    <li>✅ CCNP Certified</li>
-    <li>✅ AWS Networking Specialty Certified</li>
+    <li>✅ CCNP Enterprise</li>
+    <li>✅ AWS Networking Specialty</li>
     <li>✅ Cisco Meraki Certified</li>
-    <li>✅ CCNP Encor Certified</li>
-    <li>✅ CCNP Wirless Implementation Certified</li>
+    <li>✅ CCNP ENCOR Specialist</li>
+    <li>✅ CCNP Wirless Implementation Specializtion</li>
+    <li>✅ CCNA Automation</li>
   </ul>
 
 <h2>📬 Contact</h2>
