@@ -5,9 +5,7 @@
 <p>I design, build and automate enterprise networks: campus and SD-WAN, network access
 control, firewalls, wireless and AWS cloud networking. My focus is secure, resilient
 infrastructure that's automated wherever possible with Python, Ansible and Terraform.</p>
-<p>Outside work, I run a self-built Proxmox lab (dual Xeon, 256 GB RAM) for multi-vendor
-testing, and I publish research on hybrid-cloud SD-WAN routing and security. Interested in low-latency networking, edge compute and wireless for real-time applications
-(IEEE, Springer).</p>
+<p>Outside work, I run a self-built Proxmox lab (dual Xeon, 256 GB RAM) for multi-vendor testing, and I publish research on hybrid-cloud SD-WAN routing and security (IEEE, Springer). I'm interested in low-latency networking, edge compute and wireless for real-time applications.</p>
 
   <h2>🛠️ Projects</h2>
 
@@ -69,7 +67,7 @@ testing, and I publish research on hybrid-cloud SD-WAN routing and security. Int
 <ul>
   <li>End-to-End Visibility in Hybrid Networks: Correlating VPC Flow Logs and Thousand Eyes Telemetry for Latency Root Cause Analysis, <i>IEEE ICCMSO2026</i>, 2026. <a href="https://ieeexplore.ieee.org/abstract/document/11644157">IEEE Xplore</a></li>
   <li>Control Plane Convergence in Hybrid Networks with Evaluating Policy Propagation across On-Prem SD-WAN and Cloud Transit Gateways, <i>IEEE ICCMSO2026</i>, 2026. <a href="https://ieeexplore.ieee.org/abstract/document/11644178">IEEE Xplore</a></li>
-  <li>From Configuration to Code: A Taxonomy and Migration Framework for Translating Cisco CLI Constructs into Terraform HCL Modules, Best Paper Award, IC3T 2026 (Springer)</li>
+  <li>From Configuration to Code: A Taxonomy and Migration Framework for Translating Cisco CLI Constructs into Terraform HCL Modules, Best Paper Award, IC3T 2026 (Springer, to appear)</li>
   <li><a href="https://scholar.google.com/citations?user=qokKQxIAAAAJ&hl=en">Google Scholar profile</a></li>
 </ul>
 
